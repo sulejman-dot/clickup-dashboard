@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickUp Team Dashboard — SEOmonitor Maintenance</title>
+    <meta name="description"
+        content="Real-time team dashboard for SEOmonitor Maintenance task tracking, workload distribution, and progress visualization.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+    <!-- ═══ Header ═══ -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <span class="logo-icon">📋</span>
+                <div>
+                    <h1>ClickUp Dashboard</h1>
+                    <p class="subtitle">SEOmonitor — Maintenance Team</p>
+                </div>
+            </div>
+        </div>
+        <div class="header-right">
+            <span class="pulse-dot"></span>
+            <span class="updated-text" id="lastUpdated">Loading...</span>
+        </div>
+    </header>
+
+    <!-- ═══ KPI Cards ═══ -->
+    <section class="kpi-grid" id="kpiGrid">
+        <div class="kpi-card kpi-cyan" id="kpiOpen">
+            <div class="kpi-top-bar"></div>
+            <span class="kpi-icon">📂</span>
+            <p class="kpi-label">OPEN TASKS</p>
+            <h2 class="kpi-value" id="kpiOpenVal">—</h2>
+        </div>
+        <div class="kpi-card kpi-green" id="kpiProgress">
+            <div class="kpi-top-bar"></div>
+            <span class="kpi-icon">🔄</span>
+            <p class="kpi-label">IN PROGRESS</p>
+            <h2 class="kpi-value" id="kpiProgressVal">—</h2>
+        </div>
+        <div class="kpi-card kpi-amber" id="kpiTodo">
+            <div class="kpi-top-bar"></div>
+            <span class="kpi-icon">📝</span>
+            <p class="kpi-label">TO DO / REPORTED</p>
+            <h2 class="kpi-value" id="kpiTodoVal">—</h2>
+        </div>
+        <div class="kpi-card kpi-purple" id="kpiClosed">
+            <div class="kpi-top-bar"></div>
+            <span class="kpi-icon">✅</span>
+            <p class="kpi-label">CLOSED (14D)</p>
+            <h2 class="kpi-value" id="kpiClosedVal">—</h2>
+        </div>
+    </section>
+
+    <!-- ═══ Charts ═══ -->
+    <section class="chart-grid">
+        <div class="chart-panel" id="panelStatus">
+            <div class="chart-header">
+                <h3>📊 Status Distribution</h3>
+                <span class="badge badge-donut">DONUT</span>
+            </div>
+            <div class="chart-body">
+                <canvas id="chartStatus"></canvas>
+            </div>
+        </div>
+        <div class="chart-panel" id="panelWorkload">
+            <div class="chart-header">
+                <h3>👥 Workload by Member</h3>
+                <span class="badge badge-bar">HORIZONTAL</span>
+            </div>
+            <div class="chart-body">
+                <canvas id="chartWorkload"></canvas>
+            </div>
+        </div>
+        <div class="chart-panel" id="panelTypes">
+            <div class="chart-header">
+                <h3>🏷️ Task Types</h3>
+                <span class="badge badge-bar">BAR</span>
+            </div>
+            <div class="chart-body">
+                <canvas id="chartTypes"></canvas>
+            </div>
+        </div>
+        <div class="chart-panel" id="panelModules">
+            <div class="chart-header">
+                <h3>📦 Module Breakdown</h3>
+                <span class="badge badge-bar">BAR</span>
+            </div>
+            <div class="chart-body">
+                <canvas id="chartModules"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ Task Table ═══ -->
+    <section class="table-section">
+        <div class="table-header">
+            <h3>📋 Open Tasks</h3>
+            <div class="table-controls">
+                <input type="text" id="searchInput" placeholder="Search tasks..." class="search-input">
+                <select id="filterStatus" class="filter-select">
+                    <option value="all">All Statuses</option>
+                </select>
+                <select id="filterType" class="filter-select">
+                    <option value="all">All Types</option>
+                </select>
+            </div>
+        </div>
+        <div class="table-wrapper">
+            <table id="taskTable">
+                <thead>
+                    <tr>
+                        <th class="sortable" data-sort="name">Task</th>
+                        <th class="sortable" data-sort="status">Status</th>
+                        <th class="sortable" data-sort="type">Type</th>
+                        <th class="sortable" data-sort="module">Module</th>
+                        <th>Assignees</th>
+                        <th class="sortable" data-sort="age_days">Age</th>
+                    </tr>
+                </thead>
+                <tbody id="taskBody"></tbody>
+            </table>
+        </div>
+        <p class="table-count" id="taskCount"></p>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
