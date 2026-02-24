@@ -16,6 +16,7 @@ import requests
 # ── Configuration ──────────────────────────────────────────
 API_BASE = "https://api.clickup.com/api/v2"
 TEAM_ID = "2179830"
+MAINTENANCE_LIST = "SEOmonitor: Maintenance"
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "clickup_data.json")
 
 
@@ -94,6 +95,9 @@ def process_tasks(raw_tasks):
     records = []
 
     for t in raw_tasks:
+        # Only include tasks from the Maintenance list
+        if t.get("list", {}).get("name", "") != MAINTENANCE_LIST:
+            continue
         # Parse dates
         created = int(t.get("date_created", "0")) / 1000
         updated = int(t.get("date_updated", "0")) / 1000

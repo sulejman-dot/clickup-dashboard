@@ -1,64 +1,41 @@
 {
-  "captured_at": "2026-02-24T12:37:44.771870",
+  "captured_at": "2026-02-24T12:43:14.829760",
   "summary": {
-    "total_open": 59,
-    "in_progress": 4,
-    "todo_reported": 18,
+    "total_open": 16,
+    "in_progress": 3,
+    "todo_reported": 13,
     "closed_recent": 36,
-    "total_all": 176
+    "total_all": 130
   },
   "status_counts": {
-    "to do": 11,
-    "in progress": 4,
-    "closed": 114,
-    "reported": 7,
-    "backlog": 24,
-    "complete": 1,
-    "shaping": 4,
-    "completed": 3,
-    "pending betting": 1,
-    "reported issues": 1,
-    "ready for review": 1,
-    "ux/plg": 5
+    "to do": 8,
+    "in progress": 3,
+    "closed": 111,
+    "reported": 5,
+    "completed": 3
   },
   "workload": {
-    "Sulejman Lekovic": 37,
+    "Sulejman Lekovic": 15,
     "Laurentiu Stanescu": 2,
-    "Claudiu": 7,
+    "Claudiu": 3,
     "Marius Perde": 4,
     "Liviu Stoicescu": 2,
-    "Katty": 8,
-    "Vlad Dragu": 2,
-    "Dragos Stanciu": 2,
-    "Mihai Stefan": 3,
-    "Andrei Pantea": 1,
-    "Delia": 3,
-    "Ilya Pinzur": 1,
-    "Oluwabamise Isaiah Olanipekun": 1
+    "Katty": 2,
+    "Vlad Dragu": 1,
+    "Mihai Stefan": 3
   },
   "type_counts": {
-    "bug": 11,
-    "investigate": 7,
-    "improvement": 34,
-    "other": 7
+    "bug": 10,
+    "investigate": 2,
+    "improvement": 4
   },
   "module_counts": {
-    "writer": 7,
-    "rt": 21,
-    "rank tracker": 4,
-    "dashboard": 2,
-    "content audit": 2,
-    "general": 4,
-    "api": 4,
-    "research": 4,
-    "account settings": 1,
-    "looker": 1,
-    "exports": 2,
-    "improvement": 3,
-    "ais": 1,
-    "campaign settings": 1,
-    "billing": 1,
-    "wizard": 1
+    "writer": 2,
+    "rt": 8,
+    "rank tracker": 2,
+    "dashboard": 1,
+    "content audit": 1,
+    "research": 2
   },
   "tasks": [
     {
@@ -279,119 +256,6 @@
       "list": "SEOmonitor: Maintenance"
     },
     {
-      "id": "869c7frgv",
-      "name": "[improvement][account settings] Improve campaign differentiation for the user invites",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "account settings",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        },
-        {
-          "id": 36532797,
-          "name": "Claudiu",
-          "initials": "C"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869c7frgv",
-      "updated": "2026-02-23T16:28:34.116000",
-      "age_days": 0,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869b625tw",
-      "name": "[improvement][exports] Implement improvements for larger exports",
-      "status": "shaping",
-      "type": "improvement",
-      "module": "exports",
-      "assignees": [
-        {
-          "id": 2618214,
-          "name": "Dragos Stanciu",
-          "initials": "DS"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869b625tw",
-      "updated": "2026-02-23T09:21:36.174000",
-      "age_days": 1,
-      "list": "Sprint 25 (2/23 - 3/8)"
-    },
-    {
-      "id": "869c36yyx",
-      "name": "UI improvement",
-      "status": "ready for review",
-      "type": "other",
-      "module": "general",
-      "assignees": [
-        {
-          "id": 2625025,
-          "name": "Andrei Pantea",
-          "initials": "AP"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869c36yyx",
-      "updated": "2026-02-23T09:21:36.174000",
-      "age_days": 1,
-      "list": "Sprint 25 (2/23 - 3/8)"
-    },
-    {
-      "id": "869bywpt1",
-      "name": "[from-backlog] [improvement][API] Improve the Blended visibility",
-      "status": "shaping",
-      "type": "other",
-      "module": "improvement",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869bywpt1",
-      "updated": "2026-02-23T09:21:36.174000",
-      "age_days": 1,
-      "list": "Sprint 25 (2/23 - 3/8)"
-    },
-    {
-      "id": "869bywpx8",
-      "name": "[from-backlog] [improvement][AIS] AI brand detection algo improvement",
-      "status": "shaping",
-      "type": "other",
-      "module": "improvement",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869bywpx8",
-      "updated": "2026-02-23T09:21:36.174000",
-      "age_days": 1,
-      "list": "Sprint 25 (2/23 - 3/8)"
-    },
-    {
-      "id": "869bywpqm",
-      "name": "[from-backlog] [improvement][rt]  Improve AIO brand detection ",
-      "status": "shaping",
-      "type": "other",
-      "module": "improvement",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869bywpqm",
-      "updated": "2026-02-23T09:21:36.174000",
-      "age_days": 1,
-      "list": "Sprint 25 (2/23 - 3/8)"
-    },
-    {
-      "id": "869c7cqne",
-      "name": "[improvement][dashboard] Implement the ability to exclude campaigns in filters on the dashboard",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "dashboard",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869c7cqne",
-      "updated": "2026-02-20T12:59:46.015000",
-      "age_days": 3,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
       "id": "869c6wyk4",
       "name": "[bug][research] No results when researching the domain for spanish database",
       "status": "to do",
@@ -413,42 +277,6 @@
       "updated": "2026-02-20T10:44:23.770000",
       "age_days": 4,
       "list": "SEOmonitor: Maintenance"
-    },
-    {
-      "id": "869c6anf2",
-      "name": "[improvement][writer] Implement suggestions for meta descriptions in CW",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "writer",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869c6anf2",
-      "updated": "2026-02-18T14:01:35.238000",
-      "age_days": 5,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869c6cx2m",
-      "name": "[improvement][RT] Improve loading time when structure changes",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 4510584,
-          "name": "Katty",
-          "initials": "K"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869c6cx2m",
-      "updated": "2026-02-18T14:07:22.206000",
-      "age_days": 5,
-      "list": "Weekly Product-CS Backlog"
     },
     {
       "id": "869c6kan6",
@@ -492,52 +320,6 @@
       "list": "SEOmonitor: Maintenance"
     },
     {
-      "id": "869btrf5m",
-      "name": "[improvement][rt]  Improve AIO brand detection ",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        },
-        {
-          "id": 4510584,
-          "name": "Katty",
-          "initials": "K"
-        },
-        {
-          "id": 36532797,
-          "name": "Claudiu",
-          "initials": "C"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869btrf5m",
-      "updated": "2026-02-11T11:57:48.738000",
-      "age_days": 13,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869c3eftz",
-      "name": "[improvement][looker] Implement option to modify the groups data for Competition Insights connector",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "looker",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869c3eftz",
-      "updated": "2026-02-11T11:49:09.775000",
-      "age_days": 13,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
       "id": "869bt97fh",
       "name": "[improvement][writer] Improve keyword intent detection in SEO briefs",
       "status": "to do",
@@ -566,293 +348,6 @@
       "list": "SEOmonitor: Maintenance"
     },
     {
-      "id": "869b8etu5",
-      "name": "[improvement][rt] Discuss new chart designs for AIS",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        },
-        {
-          "id": 36532797,
-          "name": "Claudiu",
-          "initials": "C"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869b8etu5",
-      "updated": "2026-02-05T15:18:26.744000",
-      "age_days": 18,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869bxq19a",
-      "name": "[improvement][API] Improve the Blended visibility",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "api",
-      "assignees": [
-        {
-          "id": 4510584,
-          "name": "Katty",
-          "initials": "K"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bxq19a",
-      "updated": "2026-02-05T15:18:57.181000",
-      "age_days": 18,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869byepjq",
-      "name": "[improvement][API] Improve CW API error notification status",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "api",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869byepjq",
-      "updated": "2026-02-04T13:38:36.107000",
-      "age_days": 19,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869c052cu",
-      "name": "[improvement][rt] Update the %clicks desktop icon",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869c052cu",
-      "updated": "2026-02-04T14:11:36.250000",
-      "age_days": 19,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869c0v3rq",
-      "name": "[Bug][API] Bug in AI Share of Voice API Call",
-      "status": "to do",
-      "type": "bug",
-      "module": "api",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869c0v3rq",
-      "updated": "2026-02-03T18:25:51.243000",
-      "age_days": 20,
-      "list": "Board for Evzen - rename"
-    },
-    {
-      "id": "869c0murr",
-      "name": "[Investigate][General] Empty Campaign: No Keywords After Creation",
-      "status": "to do",
-      "type": "investigate",
-      "module": "general",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869c0murr",
-      "updated": "2026-02-03T13:30:52.828000",
-      "age_days": 20,
-      "list": "Board for Evzen - rename"
-    },
-    {
-      "id": "869c0m60v",
-      "name": "[Investigate][Rank Tracker] Keywords not appearing in a newly created campaign",
-      "status": "to do",
-      "type": "investigate",
-      "module": "rank tracker",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869c0m60v",
-      "updated": "2026-02-03T13:09:04.277000",
-      "age_days": 20,
-      "list": "Board for Evzen - rename"
-    },
-    {
-      "id": "869bwr8px",
-      "name": "[improvement][rt] Add annotation on the %Clicks chart for migrated campaigns",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bwr8px",
-      "updated": "2026-01-29T15:39:07.713000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869bvwmhf",
-      "name": "[improvement][writer] Prevent keyword cannibalization in SEO Briefs",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "writer",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bvwmhf",
-      "updated": "2026-01-29T15:39:08.513000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869bwnc4a",
-      "name": "[feature request][writer] Enable article template extraction from sample URLs",
-      "status": "backlog",
-      "type": "other",
-      "module": "writer",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bwnc4a",
-      "updated": "2026-01-29T15:39:08.110000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869b23fk3",
-      "name": "[improvement][rt] Improve graph colour contrast for better pattern visibility",
-      "status": "in progress",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869b23fk3",
-      "updated": "2026-01-29T15:39:17.522000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869axgewg",
-      "name": "[improvement][research] Clicking on the + sign in KV navigates to adding keywords instead of choosing the list first",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "research",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869axgewg",
-      "updated": "2026-01-29T15:39:17.875000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869b9y9gg",
-      "name": "[improvement][AIS] AI brand detection algo improvement",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "ais",
-      "assignees": [
-        {
-          "id": 4510584,
-          "name": "Katty",
-          "initials": "K"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869b9y9gg",
-      "updated": "2026-01-29T15:39:15.462000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869bku9hj",
-      "name": "[improvement][writer] Article Performance - misleading data",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "writer",
-      "assignees": [
-        {
-          "id": 4510584,
-          "name": "Katty",
-          "initials": "K"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bku9hj",
-      "updated": "2026-01-29T15:39:10.593000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869b4m05u",
-      "name": "[improvement][billing] The billing flow respurce management",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "billing",
-      "assignees": [
-        {
-          "id": 4510582,
-          "name": "Delia",
-          "initials": "D"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869b4m05u",
-      "updated": "2026-01-29T15:39:16.832000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869bdt59b",
-      "name": "[improvement][RT] Visibility explainer in migrated campaigns",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 4510584,
-          "name": "Katty",
-          "initials": "K"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bdt59b",
-      "updated": "2026-01-29T15:39:12.862000",
-      "age_days": 25,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869bypfwz",
-      "name": "\ud83d\udccb Define Task Escalation Process",
-      "status": "backlog",
-      "type": "other",
-      "module": "general",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869bypfwz",
-      "updated": "2026-01-29T10:01:47.533000",
-      "age_days": 26,
-      "list": "Shapers Backlog"
-    },
-    {
       "id": "869b4rx32",
       "name": "[bug][content audit] Pages reported for missing title and heading appear to have them",
       "status": "reported",
@@ -876,120 +371,6 @@
       "list": "SEOmonitor: Maintenance"
     },
     {
-      "id": "869amb8mp",
-      "name": "Alert and failover for missing citations on AIO - define problem and move to maintenance",
-      "status": "complete",
-      "type": "other",
-      "module": "general",
-      "assignees": [
-        {
-          "id": 2618214,
-          "name": "Dragos Stanciu",
-          "initials": "DS"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869amb8mp",
-      "updated": "2026-01-26T08:06:42.641000",
-      "age_days": 29,
-      "list": "Sprint 23 (1/26 - 2/8)"
-    },
-    {
-      "id": "869arda81",
-      "name": "[investigate][Rank Tracker] Label shows multiple times",
-      "status": "reported",
-      "type": "investigate",
-      "module": "rank tracker",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869arda81",
-      "updated": "2026-01-20T18:27:04.567000",
-      "age_days": 34,
-      "list": "Product quality"
-    },
-    {
-      "id": "869at2xkt",
-      "name": "[investigate][Research] There is a toaster for error network when search for keyword",
-      "status": "reported",
-      "type": "investigate",
-      "module": "research",
-      "assignees": [
-        {
-          "id": 32201957,
-          "name": "Oluwabamise Isaiah Olanipekun",
-          "initials": "OO"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869at2xkt",
-      "updated": "2026-01-20T18:20:14.244000",
-      "age_days": 34,
-      "list": "Product quality"
-    },
-    {
-      "id": "869ayzjxw",
-      "name": "[improvement][API] Implement AIS Visibility score for brand and competitors, along with sentiments",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "api",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869ayzjxw",
-      "updated": "2025-12-23T12:17:21.812000",
-      "age_days": 63,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869bgtudm",
-      "name": "[improvement][exports] Enrich exports under competition with Competitor data for AIO and AIS",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "exports",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bgtudm",
-      "updated": "2025-12-18T14:08:37.483000",
-      "age_days": 67,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869aye8up",
-      "name": "[improvement][writer] Implement option to select content generation for the desired language in Content Writer",
-      "status": "pending betting",
-      "type": "improvement",
-      "module": "writer",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869aye8up",
-      "updated": "2025-12-18T13:46:08.262000",
-      "age_days": 67,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "869b07ueu",
-      "name": "[improvement][RT] Seasonal algo improvement",
-      "status": "reported issues",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [],
-      "url": "https://app.clickup.com/t/869b07ueu",
-      "updated": "2025-12-18T13:23:17.007000",
-      "age_days": 67,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
       "id": "869b78hjh",
       "name": "[improvement][rt] Implement a tooltip explaining the icons on filters for rank changes",
       "status": "reported",
@@ -1008,52 +389,6 @@
       "list": "SEOmonitor: Maintenance"
     },
     {
-      "id": "869bcjxxu",
-      "name": "[investigate][rt] 0 SV for keyword with unreliable SV warning",
-      "status": "ux/plg",
-      "type": "investigate",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        },
-        {
-          "id": 36492063,
-          "name": "Vlad Dragu",
-          "initials": "VD"
-        },
-        {
-          "id": 36532797,
-          "name": "Claudiu",
-          "initials": "C"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bcjxxu",
-      "updated": "2025-12-08T12:08:12.799000",
-      "age_days": 78,
-      "list": "Product quality"
-    },
-    {
-      "id": "869bau1hj",
-      "name": "[improvement][campaign settings] The option of disabling GSC & GA for older plans",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "campaign settings",
-      "assignees": [
-        {
-          "id": 4510582,
-          "name": "Delia",
-          "initials": "D"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869bau1hj",
-      "updated": "2025-12-03T14:10:06.622000",
-      "age_days": 82,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
       "id": "869azh61k",
       "name": "[improvement][rt] Implement a tooltip in the website settings for Other Owned Media that explains its functionality",
       "status": "reported",
@@ -1070,119 +405,6 @@
       "updated": "2025-11-28T14:18:04.838000",
       "age_days": 87,
       "list": "SEOmonitor: Maintenance"
-    },
-    {
-      "id": "869aevxjz",
-      "name": "[improvement][rt] Implement status about AIS processing instead of the opportunity widget during queue/AIS kws processing",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869aevxjz",
-      "updated": "2025-09-16T13:14:59.630000",
-      "age_days": 160,
-      "list": "Weekly Product-CS Backlog"
-    },
-    {
-      "id": "86965quxx",
-      "name": "[improvement][rt] UX Improvement: enhance clarity on ''Automatic keyword suggestions'' option",
-      "status": "ux/plg",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 4510582,
-          "name": "Delia",
-          "initials": "D"
-        }
-      ],
-      "url": "https://app.clickup.com/t/86965quxx",
-      "updated": "2025-07-04T16:25:08.934000",
-      "age_days": 234,
-      "list": "Product quality"
-    },
-    {
-      "id": "869727w64",
-      "name": "[improvement][rt] Improve clarity by highlighting domain with changes in landing pages",
-      "status": "ux/plg",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        },
-        {
-          "id": 38381609,
-          "name": "Ilya Pinzur",
-          "initials": "IP"
-        }
-      ],
-      "url": "https://app.clickup.com/t/869727w64",
-      "updated": "2025-07-04T16:25:08.934000",
-      "age_days": 234,
-      "list": "Product quality"
-    },
-    {
-      "id": "86970k2wp",
-      "name": "[improvement][rt] Add county to location listings for clarity",
-      "status": "ux/plg",
-      "type": "improvement",
-      "module": "rt",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/86970k2wp",
-      "updated": "2025-07-04T16:25:08.934000",
-      "age_days": 234,
-      "list": "Product quality"
-    },
-    {
-      "id": "86960ya4w",
-      "name": "[improvement][wizard] Optimize Magic KW Algorithm for High-SV Terms",
-      "status": "ux/plg",
-      "type": "improvement",
-      "module": "wizard",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/86960ya4w",
-      "updated": "2025-07-04T16:25:08.934000",
-      "age_days": 234,
-      "list": "Product quality"
-    },
-    {
-      "id": "86991j3fj",
-      "name": "[improvement][content audit] Improve accuracy for content change tracker in Content Audit",
-      "status": "backlog",
-      "type": "improvement",
-      "module": "content audit",
-      "assignees": [
-        {
-          "id": 81790229,
-          "name": "Sulejman Lekovic",
-          "initials": "SL"
-        }
-      ],
-      "url": "https://app.clickup.com/t/86991j3fj",
-      "updated": "2025-05-13T12:38:46.740000",
-      "age_days": 286,
-      "list": "Weekly Product-CS Backlog"
     }
   ]
 }
